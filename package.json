@@ -1,0 +1,23 @@
+{
+  "name": "botrpg",
+  "version": "1.0.0",
+  "description": "Bot de Discord para mesas de Ordem Paranormal (homebrew Black Clover), integrado às fichas do C.R.I.S.",
+  "main": "index.js",
+  "scripts": {
+    "start": "node --env-file=.env index.js",
+    "deploy": "node --env-file=.env deploy-commands.js"
+  },
+  "keywords": [
+    "discord",
+    "discord-bot",
+    "discord.js",
+    "rpg",
+    "ordem-paranormal"
+  ],
+  "author": "NoteVH",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "discord.js": "^14.28.1"
+  }
+}
