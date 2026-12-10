@@ -25,7 +25,6 @@ Este projeto também é o meu **caminho de aprendizado em JavaScript**: estou es
 | Comando | O que faz | Status |
 |---|---|---|
 | `/ping` | Testa se o bot está respondendo | ✅ Pronto |
-| `/rolar 3d20+5` | Rolador com a regra do Ordem: rola N d20 e fica com o **maior** (atributo 0 → 2d20 e fica com o **menor**) | 🔜 Fase 2 |
 | `/pericia` | Rola uma perícia usando atributo + bônus da ficha | 🔜 Fase 3 |
 | `/status` | Mostra PV, SAN, PD/PE, NEX e classe do agente | 🔜 Fase 3 |
 | `/skill` | Usa uma habilidade da ficha: calcula custo em PD, dano e cópias | 🔜 Fase 4 |
@@ -37,7 +36,7 @@ Este projeto também é o meu **caminho de aprendizado em JavaScript**: estou es
 
 - [x] **Fase 0:** ambiente (Node, bot no Developer Portal, servidor de teste)
 - [x] **Fase 1:** bot online com `/ping` e comandos organizados em `commands/`
-- [ ] **Fase 2:** rolador de dados `/rolar`
+- [ ] **Fase 2:** funções de dados em `dice.js` (teste do Ordem e dano) 🟡 quase pronta
 - [ ] **Fase 3:** ler uma ficha de teste em JSON (`/pericia`, `/status`)
 - [ ] **Fase 4:** skills a partir do texto da ficha (`[bot] ...`, `Custo: X PD`, `Dano: XdY`)
 - [ ] **Fase 5:** investigar a página de campanha do C.R.I.S.
@@ -82,6 +81,7 @@ Este projeto também é o meu **caminho de aprendizado em JavaScript**: estou es
 BotRpg/
 ├── commands/
 │   └── ping.js           # cada comando: ficha (data) + resposta (execute)
+├── dice.js               # rolagens: teste do Ordem (maior de N d20) e dano ("2d6+3")
 ├── deploy-commands.js    # registra os comandos no Discord
 ├── index.js              # liga o bot e repassa cada comando para o arquivo certo
 ├── .env.example          # modelo das variáveis de ambiente
@@ -90,7 +90,7 @@ BotRpg/
 
 ## 🎲 Sobre o sistema
 
-- **Ordem Paranormal RPG**: o teste é rolar uma quantidade de d20 igual ao atributo e ficar com o maior resultado, somando os bônus da perícia.
+- **Ordem Paranormal RPG**: o teste é rolar uma quantidade de d20 igual ao atributo e ficar com o maior resultado, somando os bônus da perícia (atributo 0 → rola 2d20 e fica com o menor).
 - **Homebrew de Black Clover**: magias gastam **PD** (no lugar de PE), e skills como *Arsenal Duplicado* escalam por grau (base → discente → verdadeira).
 - **C.R.I.S.**: site de fichas da comunidade, sem API oficial. Por isso a integração está planejada para uma fase própria.
 
