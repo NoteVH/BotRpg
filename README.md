@@ -36,8 +36,8 @@ Este projeto também é o meu **caminho de aprendizado em JavaScript**: estou es
 
 - [x] **Fase 0:** ambiente (Node, bot no Developer Portal, servidor de teste)
 - [x] **Fase 1:** bot online com `/ping` e comandos organizados em `commands/`
-- [ ] **Fase 2:** funções de dados em `dice.js` (teste do Ordem e dano) 🟡 quase pronta
-- [ ] **Fase 3:** ler uma ficha de teste em JSON (`/pericia`, `/status`)
+- [x] **Fase 2:** funções de dados em `dice.js` (teste do Ordem e dano)
+- [ ] **Fase 3:** ler uma ficha de teste em JSON (`/pericia`, `/status`) 🟡 em andamento (ficha de teste pronta)
 - [ ] **Fase 4:** skills a partir do texto da ficha (`[bot] ...`, `Custo: X PD`, `Dano: XdY`)
 - [ ] **Fase 5:** investigar a página de campanha do C.R.I.S.
 - [ ] **Fase 6:** ligar o bot ao C.R.I.S. (Firestore ou userscript)
@@ -82,6 +82,8 @@ BotRpg/
 ├── commands/
 │   └── ping.js           # cada comando: ficha (data) + resposta (execute)
 ├── dice.js               # rolagens: teste do Ordem (maior de N d20) e dano ("2d6+3")
+├── fichas/
+│   └── regis.json        # ficha de teste (atributos, PV, PD e perícias) para a Fase 3
 ├── deploy-commands.js    # registra os comandos no Discord
 ├── index.js              # liga o bot e repassa cada comando para o arquivo certo
 ├── .env.example          # modelo das variáveis de ambiente
