@@ -1,0 +1,37 @@
+{
+    "name": "Regis",
+    "attributes":{
+        "str": 0,
+        "dex": 3,
+        "con": 1,
+        "int": 4,
+        "pre":2
+    },
+    "currentPv": 27,
+    "maxPv": 27,
+    "currentPd": 16,
+    "maxPd": 28,
+    "skills": [{
+        "name": "luta",
+        "attribute": "dex",
+        "bonus": 5
+    
+    },
+    {
+        "name": "furtividade",
+        "attribute": "dex",
+        "bonus": 5
+    },
+    {
+        "name": "percepcao",
+        "attribute": "int",
+        "bonus": 5
+    },
+    {
+        "name": "intimidacao",
+        "attribute": "pre",
+        "bonus": 0
+    }
+    ]}
+
+

@@ -2,7 +2,6 @@ function dice(diceNumber, diceSides) {
     const rolledDices = [];
     for (let i = 0; i < diceNumber; i++) {
         const roll = Math.floor(Math.random() * diceSides) + 1;
-        console.log(roll);
         rolledDices.push(roll);
         
     
@@ -15,13 +14,11 @@ function dice(diceNumber, diceSides) {
 function skillRoll(attribute, bonus) {
     if (attribute === 0){
         const roll = Math.min(...dice(2,20)) + bonus;
-        console.log(roll);
         return roll;
 
     }
     else {
         const roll = Math.max(...dice(attribute, 20)) + bonus;
-        console.log(roll);
         return roll;
     }
 
@@ -36,7 +33,6 @@ function damageRoll(damageDice, diceSides, damageBonus) {
         totalDamage = totalDamage + number;
     }
     totalDamage = totalDamage + damageBonus;
-    console.log(totalDamage);
     return totalDamage;
 }
 
@@ -73,11 +69,7 @@ function parseDamage(damageString) {
 
 }
 
-// testes
-console.log(parseDamage("2d6+3"));
-console.log(parseDamage("1d8-1"));
-console.log(parseDamage("1d10"));
-
+module.exports = {dice, skillRoll, damageRoll, parseDamage};
 
 
 
